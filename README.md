@@ -261,6 +261,7 @@
 
 ## Go 
 
+- [go-gost/gost](https://github.com/go-gost/gost) - GO Simple Tunnel - a simple tunnel written in golang
 - [fish2018/pansou](https://github.com/fish2018/pansou) - PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型分类。docker集成前后端，一键启动，开箱即用。仅供学习研究，请勿以各种形式用于盈利目的。 https://t.me/s/webhtv
 - [guohuiyuan/music-lib](https://github.com/guohuiyuan/music-lib) - 一个强大的网易云、QQ、酷狗、Bilibili、汽水等音乐聚合搜索与下载核心库 (Go 语言实现)
 - [huilang-me/cfsm-agent](https://github.com/huilang-me/cfsm-agent) - cfsm-agent 是 CF-Server-Monitor 的 Go Probe Agent，安装后会以 cf-probe 服务运行，定时采集服务器资源、网络流量和探测数据，并上报到指定的 Worker 地址。
@@ -1380,7 +1381,7 @@
 
 ## Others 
 
-- [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) - Free low-poly 3D models for three.js and the web: 4,308 GLB models and 41 themed kits, CC BY 4.0. The public index of polyfork.dev.
+- [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) - Free low-poly 3D models for three.js and the web: 4,318 GLB models and 41 themed kits, CC BY 4.0. The public index of polyfork.dev.
 - [LeoKlaus/plappa](https://github.com/LeoKlaus/plappa) - An Audiobook client for Jellyfin and AudioBookShelf, written in Swift/SwiftUI.
 - [agrinman/tunnelto](https://github.com/agrinman/tunnelto) - Expose your local web server to the internet with a public URL.
 - [cms-player/vod-source](https://github.com/cms-player/vod-source) - 
@@ -2125,7 +2126,7 @@
 - [bholmesdev/hubble.md](https://github.com/bholmesdev/hubble.md) - The best notepad for you and your agents
 - [bendlang/bend](https://github.com/bendlang/bend) - Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh
 - [Innei/plainscore](https://github.com/Innei/plainscore) - A plain-text music score that compiles to ABC notation and MIDI
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering
 - [aozorae/EdgeSSH](https://github.com/aozorae/EdgeSSH) - 基于 Cloudflare Workers 的轻量 WebSSH 工作台，支持主机管理、加密存储、SFTP、进程监控与地球可视化。A lightweight WebSSH workspace on Cloudflare Workers with host management, encrypted storage, SFTP, process monitoring and globe visual
 - [lmstudio-ai/lms](https://github.com/lmstudio-ai/lms) - LM Studio CLI
