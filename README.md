@@ -1388,7 +1388,7 @@
 
 ## Others 
 
-- [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) - Free low-poly 3D models for three.js and the web: 4,421 GLB models and 44 themed kits, CC BY 4.0. The public index of polyfork.dev.
+- [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) - Free low-poly 3D models for three.js and the web: 4,525 GLB models and 46 themed kits, CC BY 4.0. The public index of polyfork.dev.
 - [LeoKlaus/plappa](https://github.com/LeoKlaus/plappa) - An Audiobook client for Jellyfin and AudioBookShelf, written in Swift/SwiftUI.
 - [agrinman/tunnelto](https://github.com/agrinman/tunnelto) - Expose your local web server to the internet with a public URL.
 - [cms-player/vod-source](https://github.com/cms-player/vod-source) - 
@@ -1613,7 +1613,7 @@
 - [openai/openai-agents-python](https://github.com/openai/openai-agents-python) - A lightweight, powerful framework for multi-agent workflows
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) - Build resilient agents.
 - [microsoft/Bringing-Old-Photos-Back-to-Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life) - Bringing Old Photo Back to Life (CVPR 2020 oral)
-- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents.
 - [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) - SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]
 - [github/spec-kit](https://github.com/github/spec-kit) - 💫 Toolkit to help you get started with SDD or any other process!
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Official, Anthropic-managed directory of high quality Claude Code Plugins.
@@ -1761,6 +1761,7 @@
 
 ## Rust 
 
+- [starkware-libs/cairo](https://github.com/starkware-libs/cairo) - Cairo is the first Turing-complete language for creating provable programs for general computation.
 - [lexmount/moli](https://github.com/lexmount/moli) - Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
 - [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
